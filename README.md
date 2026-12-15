@@ -14,6 +14,11 @@ msIO reads mass spectrometry data from several tools, combines it into one SQLit
 - **SQLite storage**: combine a feature table with MGF, GNPS and SIRIUS results into one database. MSP libraries can be turned into library databases too.
 - **Annotation GUI**: match features against one or more libraries (precursor m/z, MS2 similarity), filter the results, look at MS1/MS2 spectra and structures, and annotate features, peaks, adducts, isomers and series.
 
+## Binder
+For a quick trial, you can launch a JupyterLab, upload your data and then click `Desktop` and then `msIO`, which will launch the GUI on a virtual desktop. Keep in mind, resources on the virtual desktop are limited.
+
+[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/yaza11/msIO/HEAD?urlpath=%2Flab)
+
 ## Installation
 
 Python 3.10 or newer is needed. msIO needs [LipidCalculator](https://github.com/yaza11/LipidCalculator), which is not on PyPI yet and has to be installed first:
